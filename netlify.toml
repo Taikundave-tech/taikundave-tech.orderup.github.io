@@ -1,0 +1,5 @@
+# The site's base directory setting points to a folder that doesn't exist in
+# this repo. The site lives at the repository root, so override it here.
+[build]
+  base = "/"
+  publish = "."
